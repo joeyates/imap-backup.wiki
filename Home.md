@@ -10,3 +10,4 @@ Restore functionality requires using a local instance of an SMTP server.
   * problems:
     * incomplete
     * some non-standard behaviour (e.g. doesn't support renaming INBOX)
+* [gen_smtp](https://github.com/Vagabond/gen_smtp)
